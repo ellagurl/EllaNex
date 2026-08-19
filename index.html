@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>EllaNex</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#faf8f5;color:#171717}
+    header{background:#111;color:#fff;padding:22px 6%;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:28px;font-weight:700;letter-spacing:1px}.nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:14px}
+    .hero{padding:80px 6%;background:linear-gradient(135deg,#f2e5d5,#fff);text-align:center}
+    .hero h1{font-size:52px;margin:0 0 15px}.hero p{max-width:650px;margin:0 auto 28px;line-height:1.7;color:#555}
+    .btn{display:inline-block;background:#111;color:#fff;padding:14px 24px;border-radius:8px;text-decoration:none}
+    .section{padding:55px 6%}.section h2{text-align:center;margin-bottom:35px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+    .card{background:#fff;border:1px solid #eee;border-radius:14px;overflow:hidden;box-shadow:0 5px 20px #0000000d}
+    .product-img{height:230px;background:linear-gradient(145deg,#ddd,#f5f5f5);display:flex;align-items:center;justify-content:center;font-size:60px}
+    .card-body{padding:18px}.price{font-weight:700;font-size:18px;margin:10px 0}.card button{border:0;background:#111;color:#fff;padding:11px 15px;border-radius:7px;cursor:pointer}
+    footer{background:#111;color:#fff;text-align:center;padding:28px 6%;margin-top:20px}
+    @media(max-width:600px){.hero h1{font-size:38px}.nav{display:none}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">EllaNex</div>
+  <nav class="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <h1>Welcome to EllaNex</h1>
+  <p>Discover beautiful products, simple shopping, and a modern experience designed for you.</p>
+  <a class="btn" href="#shop">Shop Now</a>
+</section>
+
+<section class="section" id="shop">
+  <h2>Featured Collection</h2>
+  <div class="grid">
+    <article class="card"><div class="product-img">✦</div><div class="card-body"><h3>Deep Wave Wig</h3><p>Soft, full and glamorous.</p><div class="price">₦120,000</div><button onclick="addToCart('Deep Wave Wig')">Add to cart</button></div></article>
+    <article class="card"><div class="product-img">✧</div><div class="card-body"><h3>Body Wave Wig</h3><p>Elegant waves for everyday luxury.</p><div class="price">₦110,000</div><button onclick="addToCart('Body Wave Wig')">Add to cart</button></div></article>
+    <article class="card"><div class="product-img">◇</div><div class="card-body"><h3>Straight Wig</h3><p>Sleek, polished and timeless.</p><div class="price">₦100,000</div><button onclick="addToCart('Straight Wig')">Add to cart</button></div></article>
+    <article class="card"><div class="product-img">❖</div><div class="card-body"><h3>Glueless Wig</h3><p>Easy to wear with a natural finish.</p><div class="price">₦125,000</div><button onclick="addToCart('Glueless Wig')">Add to cart</button></div></article>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About EllaNex</h2>
+  <p style="max-width:760px;margin:auto;text-align:center;line-height:1.8;color:#555">EllaNex is a modern online shopping concept focused on quality, beauty, style and a simple customer experience.</p>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p style="text-align:center">Email: hello@ellanex.com</p>
+</section>
+</main>
+
+<footer>© 2026 EllaNex. All rights reserved.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
